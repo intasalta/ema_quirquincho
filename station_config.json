@@ -1,0 +1,17 @@
+{
+  "folder": "quirquincho",
+  "station_id": 1707,
+  "station_code": 30663,
+  "name": "Quirquincho",
+  "short_name": "GVA Quirquincho",
+  "owner": "Ganadera Valle de Anta S.A.",
+  "city": "Joaquín V. González",
+  "province": "Salta",
+  "location_label": "Anta, Salta",
+  "latitude": -25.280025,
+  "longitude": -63.880915,
+  "elevation_m": 331,
+  "model": "Estación Automática Omixom",
+  "history_start": "2025-09-04",
+  "omixom_url": "https://new.omixom.com/station?s=30663"
+}
