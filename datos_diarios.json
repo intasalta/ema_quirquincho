@@ -11264,19 +11264,19 @@
     "hora_min": "05:00",
     "hum_media": 68.8,
     "hum_max": 86.2,
-    "hum_min": 45.2,
+    "hum_min": 43.6,
     "presion_med": 970.2,
     "lluvia_mm": 0.0,
     "lluvia_max_horaria": 0.0,
     "delta_t_med": 4.2,
     "ith_max": 82.6,
     "et_mm": 6.27,
-    "viento_med": 9.1,
+    "viento_med": 9.4,
     "rafaga_max": 42.3,
     "hora_rafaga": "11:00",
     "dir_dom": "W",
     "grados_calor": 0.0,
     "grados_frio": 4.2,
-    "registros": 13
+    "registros": 14
   }
 ]
