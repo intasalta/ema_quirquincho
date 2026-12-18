@@ -11265,18 +11265,18 @@
     "hum_media": 56.6,
     "hum_max": 86.2,
     "hum_min": 34.5,
-    "presion_med": 968.0,
+    "presion_med": 967.9,
     "lluvia_mm": 0.0,
     "lluvia_max_horaria": 0.0,
     "delta_t_med": 6.9,
     "ith_max": 84.1,
     "et_mm": 7.45,
-    "viento_med": 9.6,
+    "viento_med": 9.4,
     "rafaga_max": 42.3,
     "hora_rafaga": "11:00",
     "dir_dom": "W",
     "grados_calor": 0.0,
-    "grados_frio": 11.0,
-    "registros": 23
+    "grados_frio": 11.5,
+    "registros": 24
   }
 ]
