@@ -11295,12 +11295,12 @@
     "delta_t_med": 6.7,
     "ith_max": 86.2,
     "et_mm": 8.01,
-    "viento_med": 3.5,
+    "viento_med": 3.3,
     "rafaga_max": 29.4,
     "hora_rafaga": "16:00",
     "dir_dom": "WSW",
     "grados_calor": 0.0,
-    "grados_frio": 12.0,
-    "registros": 22
+    "grados_frio": 12.6,
+    "registros": 23
   }
 ]
