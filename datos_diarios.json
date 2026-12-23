@@ -11408,19 +11408,19 @@
     "hora_min": "06:00",
     "hum_media": 42.4,
     "hum_max": 52.2,
-    "hum_min": 29.1,
+    "hum_min": 28.8,
     "presion_med": 962.8,
     "lluvia_mm": 0.0,
     "lluvia_max_horaria": 0.0,
     "delta_t_med": 9.0,
-    "ith_max": 89.7,
+    "ith_max": 89.8,
     "et_mm": 7.87,
     "viento_med": 11.6,
     "rafaga_max": 39.2,
     "hora_rafaga": "09:00",
     "dir_dom": "W",
     "grados_calor": 0.0,
-    "grados_frio": 11.2,
+    "grados_frio": 11.3,
     "registros": 16
   }
 ]
