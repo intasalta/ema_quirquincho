@@ -11463,10 +11463,10 @@
     "delta_t_med": 5.3,
     "ith_max": 89.5,
     "et_mm": 8.78,
-    "viento_med": 7.6,
+    "viento_med": 7.5,
     "rafaga_max": 35.5,
     "hora_rafaga": "17:00",
-    "dir_dom": "WNW",
+    "dir_dom": "W",
     "grados_calor": 0.0,
     "grados_frio": 15.0,
     "registros": 21
