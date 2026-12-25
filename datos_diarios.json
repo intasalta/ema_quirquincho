@@ -11462,13 +11462,13 @@
     "lluvia_max_horaria": 0.0,
     "delta_t_med": 5.3,
     "ith_max": 89.5,
-    "et_mm": 8.68,
+    "et_mm": 8.69,
     "viento_med": 7.6,
     "rafaga_max": 35.5,
     "hora_rafaga": "17:00",
     "dir_dom": "W",
     "grados_calor": 0.0,
-    "grados_frio": 13.1,
+    "grados_frio": 13.2,
     "registros": 19
   }
 ]
