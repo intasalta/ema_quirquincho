@@ -12,7 +12,7 @@
   "wind_deg": 292,
   "wind_dir": "WNW",
   "bar": 966.0,
-  "delta_t": 7.8,
+  "delta_t": 8.0,
   "ith": 83.9,
   "source": "Omixom",
   "et_calculated": true,
@@ -51,5 +51,5 @@
   "hi_wind_speed": 25.7,
   "hi_monthly_wind_speed": 58.0,
   "hi_yearly_wind_speed": 74.7,
-  "generated_at": "2026-12-24 22:46:17"
+  "generated_at": "2026-12-24 22:48:48"
 }
