@@ -11454,21 +11454,21 @@
     "hora_max": "16:00",
     "temp_min": 27.2,
     "hora_min": "06:00",
-    "hum_media": 50.5,
+    "hum_media": 49.8,
     "hum_max": 79.4,
     "hum_min": 25.8,
-    "presion_med": 963.1,
+    "presion_med": 963.0,
     "lluvia_mm": 0.0,
     "lluvia_max_horaria": 0.0,
     "delta_t_med": 6.8,
     "ith_max": 89.5,
-    "et_mm": 8.81,
+    "et_mm": 8.82,
     "viento_med": 7.1,
     "rafaga_max": 35.5,
     "hora_rafaga": "17:00",
     "dir_dom": "WNW",
     "grados_calor": 0.0,
-    "grados_frio": 16.6,
-    "registros": 23
+    "grados_frio": 17.4,
+    "registros": 24
   }
 ]
