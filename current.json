@@ -1,14 +1,14 @@
 {
-  "ts": 1798536600,
+  "ts": 1798537200,
   "station_date": "29/12/2026",
-  "station_time": "06:30",
+  "station_time": "06:40",
   "temp_out": 24.2,
-  "hum_out": 78.3,
+  "hum_out": 77.9,
   "dew_point": 20.2,
   "heat_index": 24.2,
   "wind_chill": 24.2,
-  "wind_speed": 3.6,
-  "wind_gust": 7.6,
+  "wind_speed": 3.8,
+  "wind_gust": 8.0,
   "wind_deg": 292,
   "wind_dir": "WNW",
   "bar": 968.9,
@@ -48,8 +48,8 @@
   "hi_barometer_time": "00:00",
   "low_monthly_barometer": 961.7,
   "hi_monthly_barometer": 984.7,
-  "hi_wind_speed": 7.6,
+  "hi_wind_speed": 8.0,
   "hi_monthly_wind_speed": 78.9,
   "hi_yearly_wind_speed": 78.9,
-  "generated_at": "2026-12-29 06:32:04"
+  "generated_at": "2026-12-29 06:46:31"
 }
