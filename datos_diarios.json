@@ -11550,21 +11550,21 @@
     "hora_max": "00:00",
     "temp_min": 23.2,
     "hora_min": "02:00",
-    "hum_media": 79.5,
+    "hum_media": 79.3,
     "hum_max": 85.6,
     "hum_min": 73.2,
-    "presion_med": 969.9,
+    "presion_med": 969.8,
     "lluvia_mm": 0.0,
     "lluvia_max_horaria": 0.0,
     "delta_t_med": 2.4,
     "ith_max": 74.2,
     "et_mm": 2.64,
-    "viento_med": 1.7,
+    "viento_med": 2.0,
     "rafaga_max": 8.0,
     "hora_rafaga": "06:00",
     "dir_dom": "WNW",
     "grados_calor": 0.0,
-    "grados_frio": 1.7,
-    "registros": 7
+    "grados_frio": 2.0,
+    "registros": 8
   }
 ]
