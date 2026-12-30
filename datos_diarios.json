@@ -11580,15 +11580,15 @@
     "presion_med": 969.5,
     "lluvia_mm": 0.0,
     "lluvia_max_horaria": 0.0,
-    "delta_t_med": 3.5,
+    "delta_t_med": 3.6,
     "ith_max": 83.7,
     "et_mm": 6.05,
-    "viento_med": 7.8,
+    "viento_med": 7.7,
     "rafaga_max": 63.9,
     "hora_rafaga": "12:00",
     "dir_dom": "ENE",
     "grados_calor": 0.0,
-    "grados_frio": 6.5,
+    "grados_frio": 6.6,
     "registros": 18
   }
 ]
