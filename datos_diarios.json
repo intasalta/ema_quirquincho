@@ -11574,21 +11574,21 @@
     "hora_max": "11:00",
     "temp_min": 22.6,
     "hora_min": "06:00",
-    "hum_media": 78.5,
+    "hum_media": 77.2,
     "hum_max": 100.0,
     "hum_min": 54.1,
-    "presion_med": 968.4,
+    "presion_med": 968.8,
     "lluvia_mm": 0.0,
     "lluvia_max_horaria": 0.0,
     "delta_t_med": 3.0,
     "ith_max": 83.7,
-    "et_mm": 6.03,
-    "viento_med": 6.6,
+    "et_mm": 6.04,
+    "viento_med": 6.8,
     "rafaga_max": 63.9,
     "hora_rafaga": "12:00",
     "dir_dom": "ENE",
     "grados_calor": 0.0,
-    "grados_frio": 5.3,
-    "registros": 15
+    "grados_frio": 5.8,
+    "registros": 16
   }
 ]
