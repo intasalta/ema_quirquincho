@@ -11598,21 +11598,21 @@
     "hora_max": "00:00",
     "temp_min": 21.3,
     "hora_min": "01:00",
-    "hum_media": 84.4,
+    "hum_media": 84.8,
     "hum_max": 88.1,
     "hum_min": 80.5,
-    "presion_med": 982.3,
+    "presion_med": 982.2,
     "lluvia_mm": 0.0,
     "lluvia_max_horaria": 0.0,
     "delta_t_med": 1.8,
     "ith_max": 71.0,
     "et_mm": 2.09,
-    "viento_med": 1.6,
+    "viento_med": 1.5,
     "rafaga_max": 7.1,
     "hora_rafaga": "02:00",
     "dir_dom": "NNE",
     "grados_calor": 0.0,
-    "grados_frio": 0.4,
-    "registros": 3
+    "grados_frio": 0.6,
+    "registros": 4
   }
 ]
