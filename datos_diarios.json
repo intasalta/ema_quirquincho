@@ -11607,10 +11607,10 @@
     "delta_t_med": 1.7,
     "ith_max": 71.0,
     "et_mm": 2.09,
-    "viento_med": 2.6,
+    "viento_med": 2.4,
     "rafaga_max": 12.3,
     "hora_rafaga": "04:00",
-    "dir_dom": "ENE",
+    "dir_dom": "NE",
     "grados_calor": 0.0,
     "grados_frio": 0.7,
     "registros": 5
