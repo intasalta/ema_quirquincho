@@ -11631,12 +11631,12 @@
     "delta_t_med": 6.2,
     "ith_max": 81.8,
     "et_mm": 7.08,
-    "viento_med": 5.8,
+    "viento_med": 5.9,
     "rafaga_max": 32.7,
     "hora_rafaga": "11:00",
     "dir_dom": "W",
     "grados_calor": 0.0,
-    "grados_frio": 7.6,
+    "grados_frio": 7.5,
     "registros": 19
   }
 ]
