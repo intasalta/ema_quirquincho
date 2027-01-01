@@ -1,0 +1,64 @@
+                            ANNUAL CLIMATOLOGICAL SUMMARY
+
+NAME: GVA QUIRQUINCHO  CITY: JOAQUÍN V. GONZÁLE   STATE: SALTA
+ELEV:   331 m  LAT: 25° 16' 48" S  LONG: 63° 52' 51" W
+
+               TEMPERATURE (°C), HEAT BASE 18.3, COOL BASE 18.3
+                          DEP.  HEAT  COOL                                          
+        MEAN  MEAN        FROM  DEG   DEG                        MAX  MAX  MIN  MIN 
+ YR MO  MAX   MIN   MEAN  NORM  DAYS  DAYS  HI  DATE  LOW  DATE  >=32 <=0  <=0  <=-18 
+------------------------------------------------------------------------------------
+ 27  1  24.1  24.1  24.1   0.0     0     0  24.1   1  24.1   1    0    0    0    0
+ 27  2
+ 27  3
+ 27  4
+ 27  5
+ 27  6
+ 27  7
+ 27  8
+ 27  9
+ 27 10
+ 27 11
+ 27 12
+------------------------------------------------------------------------------------
+        24.1  24.1  24.1   0.0     0     0  24.1 JAN  24.1 JAN    0    0    0    0
+
+                                PRECIPITATION (mm)
+
+               DEP.   MAX        DAYS OF RAIN 
+               FROM   OBS.          OVER
+ YR MO  TOTAL  NORM   DAY  DATE  .2   2   20
+---------------------------------------------
+ 27  1   0.0    0.0   0.0    1    0    0    0
+ 27  2
+ 27  3
+ 27  4
+ 27  5
+ 27  6
+ 27  7
+ 27  8
+ 27  9
+ 27 10
+ 27 11
+ 27 12
+---------------------------------------------
+         0.0   0.0   0.0   --    0    0    0
+
+                                WIND SPEED (km/hr)
+                          DOM
+ YR MO   AVG.  HI   DATE  DIR
+---------------------------------
+ 27  1   4.3   7.5    1   WNW
+ 27  2
+ 27  3
+ 27  4
+ 27  5
+ 27  6
+ 27  7
+ 27  8
+ 27  9
+ 27 10
+ 27 11
+ 27 12
+---------------------------------
+         4.3   7.5  JAN   WNW

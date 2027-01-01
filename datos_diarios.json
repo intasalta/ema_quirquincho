@@ -11598,7 +11598,7 @@
     "hora_max": "16:00",
     "temp_min": 20.4,
     "hora_min": "07:00",
-    "hum_media": 65.6,
+    "hum_media": 65.5,
     "hum_max": 88.1,
     "hum_min": 38.7,
     "presion_med": 981.5,
@@ -11614,5 +11614,29 @@
     "grados_calor": 0.0,
     "grados_frio": 7.1,
     "registros": 24
+  },
+  {
+    "fecha": "2027-01-01",
+    "temp_media": 24.1,
+    "temp_max": 24.1,
+    "hora_max": "00:00",
+    "temp_min": 24.1,
+    "hora_min": "00:00",
+    "hum_media": 66.6,
+    "hum_max": 66.6,
+    "hum_min": 66.6,
+    "presion_med": 979.7,
+    "lluvia_mm": 0.0,
+    "lluvia_max_horaria": 0.0,
+    "delta_t_med": null,
+    "ith_max": 72.3,
+    "et_mm": 0.0,
+    "viento_med": 4.3,
+    "rafaga_max": 7.5,
+    "hora_rafaga": "00:00",
+    "dir_dom": "WNW",
+    "grados_calor": 0.0,
+    "grados_frio": 0.2,
+    "registros": 1
   }
 ]
