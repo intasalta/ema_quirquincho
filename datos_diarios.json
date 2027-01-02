@@ -11646,10 +11646,10 @@
     "hora_max": "01:00",
     "temp_min": 23.2,
     "hora_min": "06:00",
-    "hum_media": 66.7,
+    "hum_media": 67.7,
     "hum_max": 81.2,
     "hum_min": 52.2,
-    "presion_med": 978.9,
+    "presion_med": 979.0,
     "lluvia_mm": 0.0,
     "lluvia_max_horaria": 0.0,
     "delta_t_med": 4.2,
@@ -11660,7 +11660,7 @@
     "hora_rafaga": "02:00",
     "dir_dom": "NW",
     "grados_calor": 0.0,
-    "grados_frio": 2.2,
-    "registros": 8
+    "grados_frio": 2.5,
+    "registros": 9
   }
 ]
