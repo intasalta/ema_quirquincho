@@ -11630,13 +11630,13 @@
     "lluvia_max_horaria": 0.0,
     "delta_t_med": 6.6,
     "ith_max": 81.8,
-    "et_mm": 7.14,
+    "et_mm": 7.13,
     "viento_med": 5.4,
     "rafaga_max": 32.7,
     "hora_rafaga": "11:00",
     "dir_dom": "W",
     "grados_calor": 0.0,
-    "grados_frio": 9.1,
+    "grados_frio": 9.0,
     "registros": 22
   }
 ]
