@@ -11642,7 +11642,7 @@
   {
     "fecha": "2027-01-02",
     "temp_media": 25.6,
-    "temp_max": 30.2,
+    "temp_max": 30.7,
     "hora_max": "10:00",
     "temp_min": 23.2,
     "hora_min": "06:00",
@@ -11653,14 +11653,14 @@
     "lluvia_mm": 0.0,
     "lluvia_max_horaria": 0.0,
     "delta_t_med": 4.2,
-    "ith_max": 79.2,
-    "et_mm": 4.65,
+    "ith_max": 79.5,
+    "et_mm": 4.81,
     "viento_med": 3.0,
-    "rafaga_max": 19.1,
+    "rafaga_max": 23.4,
     "hora_rafaga": "10:00",
     "dir_dom": "W",
     "grados_calor": 0.0,
-    "grados_frio": 3.3,
+    "grados_frio": 3.4,
     "registros": 11
   }
 ]
